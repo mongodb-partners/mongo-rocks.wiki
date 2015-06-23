@@ -6,12 +6,12 @@ To report bugs, ask questions or leave feedback, please use MongoRocks Google Gr
 
 ## Repositories
 
-In version 3.0, RocksDB code is part of main Mongo repository. In 3.2 and going forward, the code for MongoRocks will be part of a separate module. There are currently two repositories:
+In version 3.0, RocksDB code is part of main Mongo repository. In 3.2 and going forward, the code for MongoRocks will be a separate module. There are currently two repositories:
 
 * https://github.com/mongodb-partners/mongo-rocks -- This is the repository for MongoRocks module for versions 3.2 and going forward. It's still in active development, as is MongoDB version 3.2.
 * https://github.com/mongodb-partners/mongo -- This is the fork of MongoDB repository and it's used for developing version 3.0. There are two branches:
-** v3.0-fb -- Development branch. This is where all the new commits and fixes go.
-** v3.0-mongorocks -- A bit more stable branch. We move v3.0-fb branch to v3.0-mongorocks when we ran it in production for a while without issues.
+ * **v3.0-fb** -- Development branch. This is where all the new commits and fixes go.
+ * **v3.0-mongorocks** -- A bit more stable branch. We move v3.0-fb branch to v3.0-mongorocks when we ran it in production for a while without issues.
 
 This all matters to you if you wish to compile from source. If not, we will publish binaries to our Google Group regularly.
 
@@ -55,7 +55,7 @@ In this section, we'll write about any issues that might happen when running Mon
 By default, Linux kernel allows each process to use only 1024 file descriptors. MongoRocks is configured in such a way that it's using 32MB files, so if your database is 1TB in size, you'll need 32K files. Before running MongoRocks, please increase the number of file descriptors that MongoDB process can use. Here's the recommended setting of ulimit from MongoDB's docs: http://docs.mongodb.org/manual/reference/ulimit/#recommended-ulimit-settings
 
 ## Monitoring and debugging
-Run `db.serverStatus()["rocksdb"]` and enjoy. We'll write a separate wiki page explaining what all of this means. In the meanwhile, you can start here: https://github.com/facebook/rocksdb/wiki/RocksDB-Tuning-Guide#compaction-stats
+Run `db.serverStatus()["rocksdb"]` and enjoy. We'll write a separate wiki page explaining what all of this means. In the meantime, you can start here: https://github.com/facebook/rocksdb/wiki/RocksDB-Tuning-Guide#compaction-stats
 
 ## Blog posts
 These blog posts describe Parse's experiences with MongoDB with RocksDB:
