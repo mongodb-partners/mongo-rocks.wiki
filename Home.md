@@ -11,7 +11,7 @@ In version 3.0, RocksDB code is part of main Mongo repository. In 3.2 and going 
 * https://github.com/mongodb-partners/mongo-rocks -- This is the repository for MongoRocks module for versions 3.2 and going forward. It's still in active development, as is MongoDB version 3.2.
 * https://github.com/mongodb-partners/mongo -- This is the fork of MongoDB repository and it's used for developing version 3.0. There is one development branch and many release branches:
  * **v3.0-fb** -- Development branch. This is where all the new commits and fixes go.
- * **v3.0.8-mongorocks** -- MongoRocks 3.0.8 release. We will keep releasing new versions in format `v3.0.x-mongorocks`
+ * **v3.0.8-mongorocks** -- MongoRocks 3.0.8 release. We will keep releasing new versions in format 'v3.0.x-mongorocks'
 
 This all matters to you if you wish to compile from source. If not, we will publish binaries to our Google Group regularly.
 
