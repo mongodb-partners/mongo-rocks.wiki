@@ -15,10 +15,6 @@ In version 3.0, RocksDB code is part of main Mongo repository. In 3.2 and going 
 
 This all matters to you if you wish to compile from source. If not, we will publish binaries to our Google Group regularly.
 
-## Stability
-
-At this point, we have been running MongoRocks in production at Parse for couple of months. 30% of Parse's replica sets are running with MongoRocks primaries. However, we are being a bit conservative and have not "released" a legit MongoDB with a version number yet. Feel free to benchmark and run shadow test, but please don't use it in production yet. We hope to release a version of MongoRocks at the beginning of July, at which point you'll be able to run in production.
-
 ## Features
 For the most part, running MongoDB with RocksDB storage engine should be transparent to the user. However, there are some cool features and configuration options that can make your experience even better.
 
