@@ -2,7 +2,7 @@
 
 MongoRocks is MongoDB with RocksDB as a storage engine. It's plugging into MongoDB though the storage engine API, which was released as part of MongoDB 3.0: http://docs.mongodb.org/manual/faq/storage/. The lastest stable version of MongoRocks is [v3.2](https://github.com/mongodb-partners/mongo-rocks/tree/v3.2), [v3.4](https://github.com/mongodb-partners/mongo-rocks/tree/v3.4) and [v4.0.3](https://github.com/mongodb-partners/mongo-rocks/tree/v4.0.3).
 
-To report bugs, ask questions or leave feedback, it's suggested to open a github issue. Or you can use MongoRocks Google Group: https://groups.google.com/forum/#!forum/mongo-rocks. For tech support or emergency issues, it is prefered to use github issue board and/or contact wolfkdy1989@gmail.com.
+To report bugs, ask questions or leave feedback, it's suggested to open a github issue.For tech support or emergency issues, it is prefered to use github issue board and/or contact wolfkdy1989@gmail.com.
 
 
 
