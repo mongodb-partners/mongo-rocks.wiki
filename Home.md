@@ -8,7 +8,7 @@ To report bugs, ask questions or leave feedback, it's suggested to open a github
 
 ## Repositories
 
-In version 3.0, RocksDB code is part of main Mongo repository. In 3.2 and going forward, the code for MongoRocks will be a separate module. There are currently two repositories:
+In version 3.X, RocksDB code is part of main Mongo repository. In 3.2 and going forward, the code for MongoRocks will be a separate module. There are currently two repositories:
 
 * https://github.com/mongodb-partners/mongo-rocks -- This is the repository for MongoRocks module for versions 3.2 and going forward. It's still in active development, as is MongoDB version 3.2.
 * https://github.com/mongodb-partners/mongo -- This is the fork of MongoDB repository and it's used for developing version 3.0. There is one development branch and many release branches:
@@ -17,7 +17,7 @@ In version 3.0, RocksDB code is part of main Mongo repository. In 3.2 and going 
 
 In **version 4.0**, the latest stable version of mongoRocks is [v4.0.3](https://github.com/mongodb-partners/mongo-rocks/tree/v4.0.3), please refer to this install manual for more details of intergrating mongoRocks4.0.3 with mongoDB-4.0.3.
 
-In **version 4.2**, the supporting of v4.2, the distributed transactions is still in proposal, it's pending to release in the forth quarter of 2020.
+In **version 4.2**, the latest stable version of mongoRocks is [v4.2.5](https://github.com/mongodb-partners/mongo-rocks/releases/tag/v4.2.5_rc2).
 
 This all matters to you if you wish to compile from source. MongoRocks is oritented to experienced developers who are willing/familiar to compile mongodb from source. Currently we don't provide binaries.
 
